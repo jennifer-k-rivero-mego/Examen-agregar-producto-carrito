@@ -1,0 +1,12 @@
+com\store\questions\CartProductValidation$1.class
+com\store\runners\AndroidTestRunner.class
+com\store\exceptions\MobileException.class
+com\store\steps\ProductSteps.class
+com\store\tasks\AddToCart.class
+com\store\utils\ScreenplayHelper.class
+com\store\hooks\AppiumHooks.class
+com\store\questions\CurrentProduct.class
+com\store\ui\ProductsScreen.class
+com\store\models\Product.class
+com\store\questions\CartProductValidation.class
+com\store\ui\CartScreen.class
